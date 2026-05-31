@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  --bg: #f6f5f3;
+  --card: #ffffff;
+  --text: #222222;
+  --muted: #5c5c5c;
+  --accent: #9a3412;
+  --accent-hover: #7f280e;
+  --ok: #1f7a3e;
+  --border: #e4ddd6;
+  --result-bg: #faf8f6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.5;
+}
+
+a {
+  color: var(--accent);
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+h1,
+h2 {
+  margin-top: 0;
+}
+
+h1 {
+  color: var(--accent);
+  letter-spacing: 0.2px;
+}
+
+ul {
+  padding-left: 20px;
+}
